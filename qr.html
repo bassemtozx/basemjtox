@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code — Velvet Lingerie</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      background: #1a1a1a;
+      color: #eee;
+    }
+    h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    .url {
+      font-size: 0.85rem;
+      color: #888;
+      margin-bottom: 1.5rem;
+      word-break: break-all;
+      text-align: center;
+    }
+    .qrcode {
+      padding: 1rem;
+      background: #fff;
+      border-radius: 12px;
+    }
+    .qrcode img {
+      display: block;
+      width: 280px;
+      height: 280px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Velvet Lingerie</h1>
+  <p class="url">https://bassemtozx.github.io/basemjtox/</p>
+  <div class="qrcode">
+    <img
+      src="https://api.qrserver.com/v1/create-qr-code/?size=280x280&amp;margin=10&amp;data=https%3A%2F%2Fbassemtozx.github.io%2Fbasemjtox%2F"
+      alt="QR code for Velvet Lingerie"
+      width="280"
+      height="280"
+    />
+  </div>
+</body>
+</html>
